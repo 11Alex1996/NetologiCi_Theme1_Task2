@@ -9,7 +9,6 @@ int main() {
 	SetConsoleOutputCP(1251);
 	string word;
 	cout << "Введите слово: "<<"\n";
-	//getline(cin, word);
 	cin >> word;
 	cout << "Вы ввели: " <<"\n"<< word;
 	return EXIT_SUCCESS;
